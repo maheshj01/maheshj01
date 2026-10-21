@@ -5,8 +5,8 @@
 I am Mahesh, I build open-source softwares. I love to build tools for productivity and contribute to open-source projects.
 
 
-<a href="https://github.com/maheshmnj/">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=maheshmnj&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Mahesh's GitHub Stats" />
+<a href="https://github.com/maheshj01/">
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=maheshj01&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Mahesh's GitHub Stats" />
 </a> 
 
 ## Interests
