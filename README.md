@@ -6,7 +6,7 @@ I am Mahesh, I build open-source softwares. I love to build tools for productivi
 
 
 <a href="https://github.com/maheshj01/">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=maheshj01&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Mahesh's GitHub Stats" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api?username=maheshj01&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Mahesh's GitHub Stats" />
 </a> 
 
 ## Interests
